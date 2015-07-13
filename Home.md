@@ -1,3 +1,3 @@
 Welcome to the dymo-cups-drivers wiki!
 
-[Build deb package]
+[Build deb package](deb_package)
